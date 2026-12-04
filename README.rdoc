@@ -34,6 +34,14 @@ basketball tournament pool.
 A Rails web application is available for collecting entries and
 running reports during the course of the pool.
 
+=== RUNNING THE WEB GUI WITH DOCKER:
+
+The web GUI is a Rails 2.3.11 app that needs Ruby 1.9.3 and OpenSSL 1.0.2,
+which modern systems no longer provide. webgui/ includes a Dockerfile and
+docker-compose.yml that build both from source and serve the app on port 3000.
+See {webgui/README.md}[https://github.com/seifertd/tournament/blob/master/webgui/README.md]
+for setup and usage.
+
 === INSTALLING THE WEB GUI:
 
 The web application can be installed by running the pool command
